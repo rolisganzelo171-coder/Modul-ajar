@@ -1,0 +1,6 @@
+{
+  "name": "Generator Modul Ajar Deep Learning MI Mambaul Ulum",
+  "description": "Aplikasi pembuatan Modul Ajar berbasis Deep Learning (Mindful, Meaningful, Joyful) untuk MI Mambaul Ulum Sumberduren, Krucil, Probolinggo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
